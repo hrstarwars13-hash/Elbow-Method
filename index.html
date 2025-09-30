@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elbow Method Visualization</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f9f9f9; }
+        h1 { color: #333; }
+        #controls { margin-bottom: 20px; }
+        #elbowPlot, #scatterPlot { background: #fff; border: 1px solid #ccc; margin: 10px 0; }
+        label { margin-right: 10px; }
+        button { margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Elbow Method for K-Means (Interactive)</h1>
+    <div id="controls">
+        <label for="numPoints">Number of Data Points:</label>
+        <input type="number" id="numPoints" value="100" min="10" max="1000">
+        <label for="maxK">Max K:</label>
+        <input type="number" id="maxK" value="10" min="2" max="20">
+        <button onclick="generateData()">Generate Data</button>
+        <button onclick="runElbow()">Run Elbow Method</button>
+    </div>
+    <canvas id="scatterPlot" width="400" height="400"></canvas>
+    <canvas id="elbowPlot" width="400" height="300"></canvas>
+    <script src="elbow.js"></script>
+</body>
+</html>
